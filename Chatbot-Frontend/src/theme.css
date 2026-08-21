@@ -1,0 +1,74 @@
+/* ============================================================
+   Assistly design system
+   Concept: "correspondence, not code" — the product is a
+   conversation partner, so the visual language borrows from
+   letters and notebooks rather than generic SaaS/AI gradients.
+   ============================================================ */
+
+:root {
+  /* Palette */
+  --ink: #1C1B18;              /* primary text, warm near-black */
+  --ink-soft: #514E48;         /* secondary text */
+  --paper: #FBF9F4;            /* app background, warm paper */
+  --paper-raised: #FFFFFF;     /* cards */
+  --paper-line: #E7E2D8;       /* hairline borders */
+  --pine: #22463D;             /* primary accent — deep pine green */
+  --pine-dark: #16302A;
+  --pine-tint: #E7EFEC;        /* pale pine for backgrounds/badges */
+  --brass: #B8873B;            /* secondary accent — brass/amber */
+  --brass-tint: #F6ECD9;
+  --danger: #A63D3D;
+
+  /* Type */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+
+  /* Radius & shadow */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --shadow-sm: 0 1px 2px rgba(28, 27, 24, 0.06);
+  --shadow-md: 0 8px 24px rgba(28, 27, 24, 0.08);
+  --shadow-lg: 0 20px 48px rgba(22, 48, 42, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--brass-tint);
+  color: var(--pine-dark);
+}
+
+:focus-visible {
+  outline: 2px solid var(--pine);
+  outline-offset: 2px;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brass);
+  font-weight: 500;
+}
